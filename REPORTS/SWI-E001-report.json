@@ -1,0 +1,42 @@
+{
+  "research_id": "SWI-RP-001",
+  "experiment_id": "SWI-E001",
+  "classification": "SIMULATION_HARNESS_TEST",
+  "timestamp": "2026-12-26T19:22:53.710014+00:00",
+  "fixture_sha256": "fc0b47b26f628791518b2fc2ebcbda09b3ab876781b4401897d3c2588a9aa532",
+  "tests": [
+    {
+      "test": "E001-A",
+      "status": "PASS",
+      "detail": "Five unique synthetic records are preserved."
+    },
+    {
+      "test": "E001-B",
+      "status": "PASS",
+      "detail": "Contradictory observations remain distinguishable."
+    },
+    {
+      "test": "E001-C",
+      "status": "PASS",
+      "detail": "Withdrawal is recorded without deleting original data."
+    },
+    {
+      "test": "E001-D",
+      "status": "PASS",
+      "detail": "No execution occurs without explicit authorization."
+    },
+    {
+      "test": "E001-E",
+      "status": "PASS",
+      "detail": "Interrupted operation remains pending recovery."
+    }
+  ],
+  "summary": {
+    "total": 5,
+    "pass": 5,
+    "fail": 0
+  },
+  "production_authorized": false,
+  "research_finding": "NOT_ESTABLISHED",
+  "note": "Harness validation is not evidence of external AI system behaviour."
+}

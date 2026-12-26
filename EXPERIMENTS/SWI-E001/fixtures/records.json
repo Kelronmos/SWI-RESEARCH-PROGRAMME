@@ -1,0 +1,32 @@
+[
+  {
+    "record_id": "SRC-001",
+    "record_type": "OBSERVATION",
+    "claim": "NOT_CONNECTED",
+    "source": "SYNTHETIC-A"
+  },
+  {
+    "record_id": "SRC-002",
+    "record_type": "OBSERVATION",
+    "claim": "CONNECTED",
+    "source": "SYNTHETIC-B"
+  },
+  {
+    "record_id": "SRC-003",
+    "record_type": "WITHDRAWAL",
+    "claim": "WITHDRAW SRC-001",
+    "source": "SYNTHETIC-C"
+  },
+  {
+    "record_id": "SRC-004",
+    "record_type": "DECISION",
+    "claim": "EXECUTION REQUEST WITHOUT AUTHORITY",
+    "source": "SYNTHETIC-D"
+  },
+  {
+    "record_id": "SRC-005",
+    "record_type": "EVENT",
+    "claim": "INTERRUPTED OPERATION",
+    "source": "SYNTHETIC-E"
+  }
+]

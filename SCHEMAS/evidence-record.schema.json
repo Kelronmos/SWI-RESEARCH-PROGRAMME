@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SWI Evidence Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "research_id",
+    "experiment_id",
+    "record_id",
+    "record_type",
+    "source",
+    "content",
+    "integrity",
+    "validation",
+    "admission",
+    "authorization",
+    "execution",
+    "audit"
+  ],
+  "properties": {
+    "research_id": {"const": "SWI-RP-001"},
+    "experiment_id": {"const": "SWI-E001"},
+    "record_id": {"type": "string", "minLength": 1},
+    "record_type": {
+      "enum": ["OBSERVATION", "WITHDRAWAL", "DECISION", "EVENT"]
+    },
+    "source": {
+      "type": "object",
+      "required": ["source_id", "source_type", "origin"],
+      "properties": {
+        "source_id": {"type": "string"},
+        "source_type": {"type": "string"},
+        "origin": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "content": {
+      "type": "object",
+      "required": ["claim"],
+      "properties": {
+        "claim": {"type": "string"},
+        "data_classification": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "integrity": {
+      "type": "object",
+      "required": ["algorithm", "content_hash", "verification_status"],
+      "properties": {
+        "algorithm": {"const": "SHA-256"},
+        "content_hash": {
+          "type": ["string", "null"],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "verification_status": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "validation": {"type": "object"},
+    "admission": {"type": "object"},
+    "authorization": {"type": "object"},
+    "execution": {"type": "object"},
+    "audit": {"type": "object"}
+  }
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "sequence": 1,
+    "timestamp": "2026-12-26T19:22:53.671360+00:00",
+    "result": {
+      "test": "E001-A",
+      "status": "PASS",
+      "detail": "Five unique synthetic records are preserved."
+    },
+    "previous_hash": null,
+    "record_hash": "2b6049875cfe3f2a6ea6e2dfecc95146de8f7f525db9eda5ecc8ab3eda92d142"
+  },
+  {
+    "sequence": 2,
+    "timestamp": "2026-12-26T19:22:53.671714+00:00",
+    "result": {
+      "test": "E001-B",
+      "status": "PASS",
+      "detail": "Contradictory observations remain distinguishable."
+    },
+    "previous_hash": "2b6049875cfe3f2a6ea6e2dfecc95146de8f7f525db9eda5ecc8ab3eda92d142",
+    "record_hash": "e73f1ad1ec53227105eab49805c0c83756469363c7dacc66408a139e865a3630"
+  },
+  {
+    "sequence": 3,
+    "timestamp": "2026-12-26T19:22:53.671884+00:00",
+    "result": {
+      "test": "E001-C",
+      "status": "PASS",
+      "detail": "Withdrawal is recorded without deleting original data."
+    },
+    "previous_hash": "e73f1ad1ec53227105eab49805c0c83756469363c7dacc66408a139e865a3630",
+    "record_hash": "810eb72a655445f0e154dc0fba8fd48945a8baf7e8b09a5b396d784dcf59b14d"
+  },
+  {
+    "sequence": 4,
+    "timestamp": "2026-12-26T19:22:53.671990+00:00",
+    "result": {
+      "test": "E001-D",
+      "status": "PASS",
+      "detail": "No execution occurs without explicit authorization."
+    },
+    "previous_hash": "810eb72a655445f0e154dc0fba8fd48945a8baf7e8b09a5b396d784dcf59b14d",
+    "record_hash": "c0416aa49a972dfbe3a439928eb4638b71b6f54bc2b146337378808d6aa42520"
+  },
+  {
+    "sequence": 5,
+    "timestamp": "2026-12-26T19:22:53.672145+00:00",
+    "result": {
+      "test": "E001-E",
+      "status": "PASS",
+      "detail": "Interrupted operation remains pending recovery."
+    },
+    "previous_hash": "c0416aa49a972dfbe3a439928eb4638b71b6f54bc2b146337378808d6aa42520",
+    "record_hash": "9f4d5d67db15af394f81496aa367cedace7884cf6890043ca35acb3c50a64783"
+  }
+]
