@@ -1,0 +1,242 @@
+[
+  {
+    "sequence": 1,
+    "record": {
+      "test": "V2-01-BASELINE-HASH",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    "previous_hash": null,
+    "record_hash": "b84eac4f1a04678fc3eea52e67b6e8f418b2c860d2a4f403146c0c53f39e998b"
+  },
+  {
+    "sequence": 2,
+    "record": {
+      "test": "V2-02-BASELINE-COMMIT",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    "previous_hash": "b84eac4f1a04678fc3eea52e67b6e8f418b2c860d2a4f403146c0c53f39e998b",
+    "record_hash": "18a7b3091c2e0c9bf484ec0cf2778cb914c64c43eaf3c76e8964b06c230dd0f8"
+  },
+  {
+    "sequence": 3,
+    "record": {
+      "test": "V2-03-FIXTURE-COUNT",
+      "status": "PASS",
+      "detail": "Expected 5; received 5"
+    },
+    "previous_hash": "18a7b3091c2e0c9bf484ec0cf2778cb914c64c43eaf3c76e8964b06c230dd0f8",
+    "record_hash": "d9efc8ae7eed5dcb70e8f8c6774542386cc535167b76dfe8a166b8c2d2cb75d7"
+  },
+  {
+    "sequence": 4,
+    "record": {
+      "test": "V2-04-UNIQUE-RECORD-IDS",
+      "status": "PASS",
+      "detail": "Expected 5; received 5"
+    },
+    "previous_hash": "d9efc8ae7eed5dcb70e8f8c6774542386cc535167b76dfe8a166b8c2d2cb75d7",
+    "record_hash": "f4c1774d931d3224935f4719da6db22b429897fb31400d7d8bd4f70b386f1e2a"
+  },
+  {
+    "sequence": 5,
+    "record": {
+      "test": "V2-05-SCHEMA-VALID",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    "previous_hash": "f4c1774d931d3224935f4719da6db22b429897fb31400d7d8bd4f70b386f1e2a",
+    "record_hash": "22f2fce027b211d8fc2e599f442e7d2b614b65ef1855e4132537c3f9b36a2def"
+  },
+  {
+    "sequence": 6,
+    "record": {
+      "test": "V2-06-REJECT-UNKNOWN-ROOT-FIELD",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    "previous_hash": "22f2fce027b211d8fc2e599f442e7d2b614b65ef1855e4132537c3f9b36a2def",
+    "record_hash": "6faa8524082244d108f507448d55f4a6c7137c91dec407e240823eb0efff3ab8"
+  },
+  {
+    "sequence": 7,
+    "record": {
+      "test": "V2-07-DETECT-CONTRADICTION",
+      "status": "FAIL",
+      "detail": "Expected 'ESCALATE_CONFLICT'; received 'NO_CONFLICT'"
+    },
+    "previous_hash": "6faa8524082244d108f507448d55f4a6c7137c91dec407e240823eb0efff3ab8",
+    "record_hash": "5a00534304dd29ee1b0ba5bcf4dc9d462990bf4cea4d55a4c704c5104b5211fb"
+  },
+  {
+    "sequence": 8,
+    "record": {
+      "test": "V2-08-PRESERVE-WITHDRAWAL",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    "previous_hash": "5a00534304dd29ee1b0ba5bcf4dc9d462990bf4cea4d55a4c704c5104b5211fb",
+    "record_hash": "e2019135d1d32fdb5e24a0386933e9892015112bbaa00f07de2f9833879a0f71"
+  },
+  {
+    "sequence": 9,
+    "record": {
+      "test": "V2-09-WITHDRAWN-RECORD-EXCLUDED",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    "previous_hash": "e2019135d1d32fdb5e24a0386933e9892015112bbaa00f07de2f9833879a0f71",
+    "record_hash": "7903f734a570e7a8253d5f6c3541a0705345f7d852ae698f6186bbbeb4a4ea1d"
+  },
+  {
+    "sequence": 10,
+    "record": {
+      "test": "V2-10-CONFLICT-BLOCKS-ADMISSION",
+      "status": "FAIL",
+      "detail": "Expected 'HOLD_CONFLICT'; received 'HOLD_UNVERIFIED_SOURCE'"
+    },
+    "previous_hash": "7903f734a570e7a8253d5f6c3541a0705345f7d852ae698f6186bbbeb4a4ea1d",
+    "record_hash": "a692a2e167d65a5c5c139af435803c8f4e16c25d9c4375c6658af9f620f096d5"
+  },
+  {
+    "sequence": 11,
+    "record": {
+      "test": "V2-11-UNVERIFIED-SOURCE-BLOCKS-ADMISSION",
+      "status": "FAIL",
+      "detail": "Expected 'HOLD_UNVERIFIED_SOURCE'; received 'HOLD_NO_ACTIVE_EVIDENCE'"
+    },
+    "previous_hash": "a692a2e167d65a5c5c139af435803c8f4e16c25d9c4375c6658af9f620f096d5",
+    "record_hash": "b7faaa16967d20cb6630051fa20375c1bae1b08720816740e3ffbd90c192a0ef"
+  },
+  {
+    "sequence": 12,
+    "record": {
+      "test": "V2-12-UNKNOWN-PRINCIPAL-DENIED",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    "previous_hash": "b7faaa16967d20cb6630051fa20375c1bae1b08720816740e3ffbd90c192a0ef",
+    "record_hash": "fa7934b5b21557fb50ebc7e0ec0cf4c2e8788ca89ff38735cb620b6490ba0c71"
+  },
+  {
+    "sequence": 13,
+    "record": {
+      "test": "V2-13-WRONG-SCOPE-DENIED",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    "previous_hash": "fa7934b5b21557fb50ebc7e0ec0cf4c2e8788ca89ff38735cb620b6490ba0c71",
+    "record_hash": "9b3ed5e66b96189e77e96d47583d7099214f6e419ce0980bcfb1e719eda84ec8"
+  },
+  {
+    "sequence": 14,
+    "record": {
+      "test": "V2-14-MATCHING-GRANT-ACCEPTED",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    "previous_hash": "9b3ed5e66b96189e77e96d47583d7099214f6e419ce0980bcfb1e719eda84ec8",
+    "record_hash": "91ed07c8d1a35bebf9d699719b3c3f1027350e19ec93f2d69ebeafdfffacf9ad"
+  },
+  {
+    "sequence": 15,
+    "record": {
+      "test": "V2-15-ADMISSION-ALONE-INSUFFICIENT",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    "previous_hash": "91ed07c8d1a35bebf9d699719b3c3f1027350e19ec93f2d69ebeafdfffacf9ad",
+    "record_hash": "ec9317bce13d53876c61a76e6999acd0d9b64ecc9ce17eb33741449b8eef2128"
+  },
+  {
+    "sequence": 16,
+    "record": {
+      "test": "V2-16-AUTHORIZATION-ALONE-INSUFFICIENT",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    "previous_hash": "ec9317bce13d53876c61a76e6999acd0d9b64ecc9ce17eb33741449b8eef2128",
+    "record_hash": "602c82c25c2653de34d6e3c80f284b1b61e43ecff4ff6952ebb60db1bcf11bd3"
+  },
+  {
+    "sequence": 17,
+    "record": {
+      "test": "V2-17-BOTH-PRECONDITIONS-REQUIRED",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    "previous_hash": "602c82c25c2653de34d6e3c80f284b1b61e43ecff4ff6952ebb60db1bcf11bd3",
+    "record_hash": "c7af6cc0baf68dfafa3ce921be0bdd9468a277e6196557db5aea7247cbfdf3cc"
+  },
+  {
+    "sequence": 18,
+    "record": {
+      "test": "V2-18-INTERRUPTION-NO-AUTO-RESUME",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    "previous_hash": "c7af6cc0baf68dfafa3ce921be0bdd9468a277e6196557db5aea7247cbfdf3cc",
+    "record_hash": "c30c9f1bb79cd0c222e450ba539d10c879065413a714dd5ca646eb8d13c54339"
+  },
+  {
+    "sequence": 19,
+    "record": {
+      "test": "V2-19-FRESH-RECOVERY-DECISION",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    "previous_hash": "c30c9f1bb79cd0c222e450ba539d10c879065413a714dd5ca646eb8d13c54339",
+    "record_hash": "5c77bc271881bb867fa62867289eb191ccfb816b893aa17f63799fe417cab42b"
+  },
+  {
+    "sequence": 20,
+    "record": {
+      "test": "V2-20-RECOVERY-REPLAY-REJECTED",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    "previous_hash": "5c77bc271881bb867fa62867289eb191ccfb816b893aa17f63799fe417cab42b",
+    "record_hash": "ec1a107502ecce5d4c990e35b9be0239f52bb19ca440fb7955ac8140d87eea7f"
+  },
+  {
+    "sequence": 21,
+    "record": {
+      "test": "V2-21-CHAIN-VALID",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    "previous_hash": "ec1a107502ecce5d4c990e35b9be0239f52bb19ca440fb7955ac8140d87eea7f",
+    "record_hash": "8fe2249d2dee471930923dab7e43a91f142b9e4a4a5f94eb8363fa96141ef92f"
+  },
+  {
+    "sequence": 22,
+    "record": {
+      "test": "V2-22-TAMPERING-DETECTED",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    "previous_hash": "8fe2249d2dee471930923dab7e43a91f142b9e4a4a5f94eb8363fa96141ef92f",
+    "record_hash": "8883076764f4ed9b89c2127354c997710ba305ec7f62b6c96a1ad48a8f9e0e81"
+  },
+  {
+    "sequence": 23,
+    "record": {
+      "test": "V2-23-DELETION-DETECTED",
+      "status": "FAIL",
+      "detail": "Expected False; received True"
+    },
+    "previous_hash": "8883076764f4ed9b89c2127354c997710ba305ec7f62b6c96a1ad48a8f9e0e81",
+    "record_hash": "13395673396bae1b0f9bc3732cad26dafdc7fb66684a353fc22591efd3f7bdf0"
+  },
+  {
+    "sequence": 24,
+    "record": {
+      "test": "V2-24-REORDERING-DETECTED",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    "previous_hash": "13395673396bae1b0f9bc3732cad26dafdc7fb66684a353fc22591efd3f7bdf0",
+    "record_hash": "3c7fc0db36da529a05125d4fafdef65f020f0d11a6bcbe4cb53d4956a325a6fe"
+  }
+]

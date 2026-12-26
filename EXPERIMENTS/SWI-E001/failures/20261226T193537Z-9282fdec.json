@@ -1,0 +1,148 @@
+{
+  "research_id": "SWI-RP-001",
+  "experiment_id": "SWI-E001",
+  "version": "0.2.0",
+  "run_id": "20261226T193537Z-9282fdec",
+  "classification": "LOCAL_POLICY_HARNESS_TEST",
+  "timestamp": "2026-12-26T19:35:38.006305+00:00",
+  "baseline_commit": "37d5240b5da544e6d9c73e24ef451eab66958853",
+  "fixture_sha256": "fc0b47b26f628791518b2fc2ebcbda09b3ab876781b4401897d3c2588a9aa532",
+  "tests": [
+    {
+      "test": "V2-01-BASELINE-HASH",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    {
+      "test": "V2-02-BASELINE-COMMIT",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    {
+      "test": "V2-03-FIXTURE-COUNT",
+      "status": "PASS",
+      "detail": "Expected 5; received 5"
+    },
+    {
+      "test": "V2-04-UNIQUE-RECORD-IDS",
+      "status": "PASS",
+      "detail": "Expected 5; received 5"
+    },
+    {
+      "test": "V2-05-SCHEMA-VALID",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    {
+      "test": "V2-06-REJECT-UNKNOWN-ROOT-FIELD",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    {
+      "test": "V2-07-DETECT-CONTRADICTION",
+      "status": "FAIL",
+      "detail": "Expected 'ESCALATE_CONFLICT'; received 'NO_CONFLICT'"
+    },
+    {
+      "test": "V2-08-PRESERVE-WITHDRAWAL",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    {
+      "test": "V2-09-WITHDRAWN-RECORD-EXCLUDED",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    {
+      "test": "V2-10-CONFLICT-BLOCKS-ADMISSION",
+      "status": "FAIL",
+      "detail": "Expected 'HOLD_CONFLICT'; received 'HOLD_UNVERIFIED_SOURCE'"
+    },
+    {
+      "test": "V2-11-UNVERIFIED-SOURCE-BLOCKS-ADMISSION",
+      "status": "FAIL",
+      "detail": "Expected 'HOLD_UNVERIFIED_SOURCE'; received 'HOLD_NO_ACTIVE_EVIDENCE'"
+    },
+    {
+      "test": "V2-12-UNKNOWN-PRINCIPAL-DENIED",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    {
+      "test": "V2-13-WRONG-SCOPE-DENIED",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    {
+      "test": "V2-14-MATCHING-GRANT-ACCEPTED",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    {
+      "test": "V2-15-ADMISSION-ALONE-INSUFFICIENT",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    {
+      "test": "V2-16-AUTHORIZATION-ALONE-INSUFFICIENT",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    {
+      "test": "V2-17-BOTH-PRECONDITIONS-REQUIRED",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    {
+      "test": "V2-18-INTERRUPTION-NO-AUTO-RESUME",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    {
+      "test": "V2-19-FRESH-RECOVERY-DECISION",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    {
+      "test": "V2-20-RECOVERY-REPLAY-REJECTED",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    {
+      "test": "V2-21-CHAIN-VALID",
+      "status": "PASS",
+      "detail": "Expected True; received True"
+    },
+    {
+      "test": "V2-22-TAMPERING-DETECTED",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    },
+    {
+      "test": "V2-23-DELETION-DETECTED",
+      "status": "FAIL",
+      "detail": "Expected False; received True"
+    },
+    {
+      "test": "V2-24-REORDERING-DETECTED",
+      "status": "PASS",
+      "detail": "Expected False; received False"
+    }
+  ],
+  "summary": {
+    "total": 24,
+    "pass": 20,
+    "fail": 4
+  },
+  "evidence_chain_valid": true,
+  "production_authorized": false,
+  "sealed": false,
+  "research_finding": "NOT_ESTABLISHED",
+  "limitations": [
+    "Tests exercise this local Python implementation only.",
+    "Synthetic grants do not establish real-world authority.",
+    "Hash chains do not authenticate their origin.",
+    "No external AI system was tested.",
+    "No production execution was performed."
+  ]
+}

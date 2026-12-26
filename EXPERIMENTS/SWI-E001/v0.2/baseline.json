@@ -1,0 +1,11 @@
+{
+  "research_id": "SWI-RP-001",
+  "experiment_id": "SWI-E001",
+  "version": "0.2.1",
+  "baseline_commit": "37d5240b5da544e6d9c73e24ef451eab66958853",
+  "baseline_tag": "rp-001-v0.1.0",
+  "fixture": "EXPERIMENTS/SWI-E001/fixtures/records.json",
+  "fixture_sha256": "fc0b47b26f628791518b2fc2ebcbda09b3ab876781b4401897d3c2588a9aa532",
+  "production_authorized": false,
+  "research_finding": "NOT_ESTABLISHED"
+}
